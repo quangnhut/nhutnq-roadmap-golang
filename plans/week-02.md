@@ -10,10 +10,10 @@ Drills go in `exercises/week02/<name>/main.go` as before. From Day 5 on, drills 
 
 **Read:** [Tour: Interfaces](https://go.dev/tour/methods/9) (pages 9–25) · [Go by Example: Interfaces](https://gobyexample.com/interfaces)
 
-- [ ] Drill `shapes2`: define a `Shape` interface (`Area`, `Perimeter`), put Week 1's `Rect` and `Circle` in one `[]Shape`, and print the total area
-- [ ] Drill `stringer`: give `Rect` a `String() string` method and see how `fmt.Println(r)` changes
-- [ ] Drill `typeswitch`: `describe(v any)` prints different text for `int`, `string`, `Shape` and anything else
-- [ ] Drill `reader`: count the bytes from any `io.Reader`, then call it with a `strings.Reader` and an `*os.File`. Same function, two sources
+- [x] Drill `shapes2`: define a `Shape` interface (`Area`, `Perimeter`), put Week 1's `Rect` and `Circle` in one `[]Shape`, and print the total area
+- [x] Drill `stringer`: give `Rect` a `String() string` method and see how `fmt.Println(r)` changes
+- [x] Drill `typeswitch`: `describe(v any)` prints different text for `int`, `string`, `Shape` and anything else
+- [x] Drill `reader`: count the bytes from any `io.Reader`, then call it with a `strings.Reader` and an `*os.File`. Same function, two sources
 
 **Check yourself:** Why don't Go types need to say `implements`? Why are small interfaces (1–2 methods) better?
 
