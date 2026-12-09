@@ -22,14 +22,14 @@ Before you ask for a review: `gofmt -l . && go vet ./...` should print nothing.
 
 **Read:** [Tour of Go: Basics → Packages, variables, and functions](https://go.dev/tour/basics/1)
 
-- [ ] Install the latest stable Go from https://go.dev/dl (Linux tarball → `/usr/local/go`, then add `export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin` to `~/.bashrc`)
-- [ ] `go version` and `go env GOPATH` work in a new terminal
-- [ ] VS Code: install the **Go** extension, then run "Go: Install/Update Tools" from the Command Palette (installs `gopls`, `dlv`, `staticcheck`)
-- [ ] `go mod init` at the repo root (see above). Open `go.mod` and read what it contains
-- [ ] Drill `hello`: print "Hello, Go!" and today's date using `time.Now().Format("2006-01-02")`. Find out why Go uses 2006-01-02
+- [x] Install the latest stable Go from https://go.dev/dl (Linux tarball → `/usr/local/go`, then add `export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin` to `~/.bashrc`)
+- [x] `go version` and `go env GOPATH` work in a new terminal
+- [x] VS Code: install the **Go** extension, then run "Go: Install/Update Tools" from the Command Palette (installs `gopls`, `dlv`, `staticcheck`)
+- [x] `go mod init` at the repo root (see above). Open `go.mod` and read what it contains
+- [x] Drill `hello`: print "Hello, Go!" and today's date using `time.Now().Format("2006-01-02")`. Find out why Go uses 2006-01-02
 - [ ] Try all 5 commands on `hello`: `go run`, `go build` (run the binary), `go fmt` (mess up the indentation first), `go vet`, `go doc fmt.Println`
-- [ ] Drill `greet`: read a name from `os.Args`. Print "Hello, <name>!" or a usage message if none was given
-- [ ] Commit: `week1 day1: toolchain + hello`
+- [x] Drill `greet`: read a name from `os.Args`. Print "Hello, <name>!" or a usage message if none was given
+- [x] Commit: `week1 day1: toolchain + hello`
 
 **Check yourself:** What is the difference between `go run` and `go build`? What does `go.mod` record?
 
