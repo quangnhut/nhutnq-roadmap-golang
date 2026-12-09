@@ -21,10 +21,10 @@ Drills go in `exercises/week02/<name>/main.go` as before. From Day 5 on, drills 
 
 **Read:** [Go blog: Working with errors in Go 1.13](https://go.dev/blog/go1.13-errors) · [Go by Example: Errors](https://gobyexample.com/errors), [Custom Errors](https://gobyexample.com/custom-errors)
 
-- [ ] Drill `wrap`: `loadConfig` calls `readFile`, and each one adds context with `fmt.Errorf("...: %w", err)`. Print the full chain
-- [ ] Drill `sentinel`: `ErrNotFound`, checked with `errors.Is` through 2 layers of wrapping
-- [ ] Drill `customerr`: a `ValidationError{Field, Reason}` type, pulled back out with `errors.As`
-- [ ] Drill `panicrecover`: see when `panic` is right (almost never) and how `recover` in a deferred function works
+- [x] Drill `wrap`: `loadConfig` calls `readFile`, and each one adds context with `fmt.Errorf("...: %w", err)`. Print the full chain
+- [x] Drill `sentinel`: `ErrNotFound`, checked with `errors.Is` through 2 layers of wrapping
+- [x] Drill `customerr`: a `ValidationError{Field, Reason}` type, pulled back out with `errors.As`
+- [x] Drill `panicrecover`: see when `panic` is right (almost never) and how `recover` in a deferred function works
 
 **Check yourself:** `%w` vs `%v` in `Errorf`? `errors.Is` vs `errors.As`?
 
