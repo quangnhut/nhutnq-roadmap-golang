@@ -75,12 +75,12 @@ Before you ask for a review: `gofmt -l . && go vet ./...` should print nothing.
 
 **Read:** Tour: [Pointers & structs](https://go.dev/tour/moretypes/1) + [Methods](https://go.dev/tour/methods/1) (up to Interfaces)
 
-- [ ] Drill `pointers`: write `func double(x int)` and `func doublePtr(x *int)`, then show which one changes the caller's value
-- [ ] Drill `bank`: an `Account` struct with `Owner`, `Balance`. Add methods `Deposit(amount)` and `Withdraw(amount) error` (error if there isn't enough money)
+- [x] Drill `pointers`: write `func double(x int)` and `func doublePtr(x *int)`, then show which one changes the caller's value
+- [x] Drill `bank`: an `Account` struct with `Owner`, `Balance`. Add methods `Deposit(amount)` and `Withdraw(amount) error` (error if there isn't enough money)
   - First write `Deposit` with a **value** receiver and watch it "not work". Then fix it with a pointer receiver and explain why
-- [ ] Drill `shapes`: `Rect` and `Circle` structs, each with `Area()` and `Perimeter()`. Store them in a slice (peek at interfaces; the deep dive is next week)
-- [ ] Drill `embed`: a `Person` struct embedded in an `Employee`. Call a `Person` method on an `Employee`
-- [ ] Commit
+- [x] Drill `shapes`: `Rect` and `Circle` structs, each with `Area()` and `Perimeter()`. Store them in a slice (peek at interfaces; the deep dive is next week)
+- [x] Drill `embed`: a `Person` struct embedded in an `Employee`. Call a `Person` method on an `Employee`
+- [x] Commit
 
 **Check yourself:** Rule of thumb for value vs pointer receivers? Can a nil pointer have a method called on it?
 

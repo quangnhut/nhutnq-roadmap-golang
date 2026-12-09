@@ -9,7 +9,7 @@ import "fmt"
 // steps. Each regrowth means a new backing array.
 func main() {
 	var s []int
-	for i := 0; i < 20; i++ {
+	for i := range 20 {
 		s = append(s, i)
 		fmt.Printf("len=%2d cap=%2d\n", len(s), cap(s))
 	}
