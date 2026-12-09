@@ -50,11 +50,11 @@ Before you ask for a review: `gofmt -l . && go vet ./...` should print nothing.
 
 **Read:** [Go by Example: Functions → Closures](https://gobyexample.com/functions) (Functions, Multiple Return Values, Variadic, Closures, Recursion)
 
-- [ ] Drill `divide`: `func divide(a, b float64) (float64, error)`. Return an error for division by zero, and handle it in `main` with `if err != nil`
-- [ ] Drill `stats`: `func stats(nums ...float64) (min, max, avg float64)` with named returns. Call it with literals and with a slice (`nums...`)
-- [ ] Drill `counter`: write `func makeCounter() func() int`. Show that two counters keep separate state
-- [ ] Drill `fib`: Fibonacci done recursively and iteratively. Time both for n=40 with `time.Since`
-- [ ] Commit
+- [x] Drill `divide`: `func divide(a, b float64) (float64, error)`. Return an error for division by zero, and handle it in `main` with `if err != nil`
+- [x] Drill `stats`: `func stats(nums ...float64) (min, max, avg float64)` with named returns. Call it with literals and with a slice (`nums...`)
+- [x] Drill `counter`: write `func makeCounter() func() int`. Show that two counters keep separate state
+- [x] Drill `fib`: Fibonacci done recursively and iteratively. Time both for n=40 with `time.Since`
+- [x] Commit
 
 **Check yourself:** When do named returns help, and when do they hurt readability? What does a closure capture?
 
