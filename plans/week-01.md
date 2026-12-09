@@ -37,12 +37,12 @@ Before you ask for a review: `gofmt -l . && go vet ./...` should print nothing.
 
 **Read:** Tour Basics (types → constants) + [Flow control](https://go.dev/tour/flowcontrol/1)
 
-- [ ] Drill `zerovalues`: declare one variable of each type (`int`, `float64`, `string`, `bool`, pointer, slice, map) without assigning, and print them with `%v` and `%#v`
-- [ ] Drill `convert`: Celsius ↔ Fahrenheit converter. Read `-c 30` or `-f 86` from `os.Args`, parse with `strconv.ParseFloat`, handle a bad number
-- [ ] Drill `fizzbuzz`: 1–100, using a `switch` with no condition (`switch { case ...: }`)
-- [ ] Tour exercise: [Loops and Functions](https://go.dev/tour/flowcontrol/8) (Newton's square root). Stop when the change is smaller than 1e-10
-- [ ] Drill `deferorder`: `defer` 3 prints inside a loop and predict the order *before* running it. Then defer a function that reads a variable you change after the defer. Explain the result
-- [ ] Commit
+- [x] Drill `zerovalues`: declare one variable of each type (`int`, `float64`, `string`, `bool`, pointer, slice, map) without assigning, and print them with `%v` and `%#v`
+- [x] Drill `convert`: Celsius ↔ Fahrenheit converter. Read `-c 30` or `-f 86` from `os.Args`, parse with `strconv.ParseFloat`, handle a bad number
+- [x] Drill `fizzbuzz`: 1–100, using a `switch` with no condition (`switch { case ...: }`)
+- [x] Tour exercise: [Loops and Functions](https://go.dev/tour/flowcontrol/8) (Newton's square root). Stop when the change is smaller than 1e-10
+- [x] Drill `deferorder`: `defer` 3 prints inside a loop and predict the order *before* running it. Then defer a function that reads a variable you change after the defer. Explain the result
+- [x] Commit
 
 **Check yourself:** What are the zero values of a map and a slice, and which one can you safely write to? Why does Go have only `for`?
 
