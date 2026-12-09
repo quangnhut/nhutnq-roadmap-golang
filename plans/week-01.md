@@ -62,12 +62,12 @@ Before you ask for a review: `gofmt -l . && go vet ./...` should print nothing.
 
 **Read:** [Tour: More types (slices, maps)](https://go.dev/tour/moretypes/7) + the blog post [Go Slices: usage and internals](https://go.dev/blog/slices-intro)
 
-- [ ] Drill `slicecap`: append 20 ints to an empty slice and print `len` and `cap` after each append. Describe the growth pattern
-- [ ] Drill `aliasing`: `a := []int{1,2,3,4,5}; b := a[1:3]`. Change `b[0]`, then `append` to `b`, printing `a` after each step. Explain why `a` changed. Fix it with `copy` or a full slice expression `a[1:3:3]`
-- [ ] Drill `sliceutils`: `reverse([]int)`, `dedupe([]string) []string` (keep order), `filter(nums []int, keep func(int) bool) []int`
+- [x] Drill `slicecap`: append 20 ints to an empty slice and print `len` and `cap` after each append. Describe the growth pattern
+- [x] Drill `aliasing`: `a := []int{1,2,3,4,5}; b := a[1:3]`. Change `b[0]`, then `append` to `b`, printing `a` after each step. Explain why `a` changed. Fix it with `copy` or a full slice expression `a[1:3:3]`
+- [x] Drill `sliceutils`: `reverse([]int)`, `dedupe([]string) []string` (keep order), `filter(nums []int, keep func(int) bool) []int`
 - [ ] Tour exercises: [Slices](https://go.dev/tour/moretypes/18) and [Maps](https://go.dev/tour/moretypes/23) (WordCount)
-- [ ] Drill `wordfreq`: read a text file, then print the top 10 words by count. Sort with `sort.Slice` or `slices.SortFunc`
-- [ ] Commit
+- [x] Drill `wordfreq`: read a text file, then print the top 10 words by count. Sort with `sort.Slice` or `slices.SortFunc`
+- [x] Commit
 
 **Check yourself:** What 3 fields make up a slice header? What happens when you read a missing key from a map? How do you tell "missing" from "zero" (`v, ok := m[k]`)?
 
