@@ -8,8 +8,8 @@ Started: 2026-12-08 · Budget: ~25 h/week
 
 | Week | Topic | Project | Plan | Status |
 | --- | --- | --- | --- | --- |
-| 1 | Core language | drills | [week-01](plans/week-01.md) | In progress |
-| 2 | Idiomatic Go | `taskr` CLI | (unlocks after week 1) | Not started |
+| 1 | Core language | drills | [week-01](plans/week-01.md) | Done (self-check skipped) |
+| 2 | Idiomatic Go | `taskr` CLI | [week-02](plans/week-02.md) | Ready |
 | 3 | HTTP and APIs | GoShop v1 | | Not started |
 | 4 | PostgreSQL | GoShop v1 | | Not started |
 | 5 | Auth, testing, clean architecture | GoShop v2 | | Not started |
