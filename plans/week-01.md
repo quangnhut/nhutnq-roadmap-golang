@@ -88,12 +88,12 @@ Before you ask for a review: `gofmt -l . && go vet ./...` should print nothing.
 
 - [ ] Finish the remaining Tour of Go pages you skipped in Basics and Methods (skip Generics and Concurrency, they come next week)
 - [ ] 6–8 easy problems on [Exercism's Go track](https://exercism.org/tracks/go). Install the CLI so you run the tests locally
-- [ ] **Mini-project `contacts`** (2–3 h): an in-memory contact book with a menu loop in the terminal (`bufio.Scanner` on stdin)
+- [x] **Mini-project `contacts`** (2–3 h): an in-memory contact book with a menu loop in the terminal (`bufio.Scanner` on stdin)
   - `Contact{Name, Phone, Email}`, stored in `map[string]Contact`
   - Commands: `add`, `list` (sorted by name), `find <name>`, `delete <name>`, `quit`
   - Validate input: an empty name returns an error, and so does a duplicate. Never panic
   - Split logic into functions and methods on a `Book` struct so `main` stays short
-- [ ] Commit
+- [x] Commit
 
 ## Day 7 (Sun): Review and reflect
 
